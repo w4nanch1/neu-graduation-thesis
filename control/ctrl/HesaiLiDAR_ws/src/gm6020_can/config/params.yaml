@@ -1,0 +1,15 @@
+#motor1:rotoing\ID:6
+#motor2:swing\ID:7
+
+#motor1
+setting_speed1: 20  #rpm
+setting_angle1: 0  #degree
+
+#motor2
+setting_speed2: 2  #rpm
+setting_angle2: 330  #330  #60  #degree
+
+pid_p: 10
+pid_i: 2
+pid_d: 0
+

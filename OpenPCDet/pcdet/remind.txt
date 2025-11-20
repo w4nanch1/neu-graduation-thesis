@@ -1,0 +1,23 @@
+训练：python ./train.py --cfg_file ./cfgs/coal_models/pointpillar.yaml --batch_size 2 --epochs 300
+分开训练：python ./train_split.py --batch_size 2 --epochs 100
+
+
+测试：python demo.py --cfg_file cfgs/coal_models/pointpillar.yaml --ckpt ../output/cfgs/coal_models/pointpillar/default/ckpt/checkpoint_epoch_300.pth --data_path ../data/coal/testing/points/ 
+分开测试：python demo_split.py --ckpt checkpoint_epoch_300.pth
+
+
+训练：
+	kitti的label格式是 dz dy dx x y z  
+	但此时 自定义训练的格式是 x y z dx dy dz heading class
+	训练时去掉了data_augment 因此不需要生成info文件
+	训练集的格式是txt ，只需要x y z不用intensity
+	
+point cloud range设置：
+	z-axis = voxel
+	现在设置的是[-17.6, -8, -2, 17.6, 8, 2] voxel size [0.05, 0.05, 4]
+
+
+
+
+
+

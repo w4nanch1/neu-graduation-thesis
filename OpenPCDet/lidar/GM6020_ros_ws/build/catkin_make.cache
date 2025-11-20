@@ -1,0 +1,2 @@
+gm6020_can
+-DCATKIN_DEVEL_PREFIX=/home/hanjiayi/GM6020_ros_ws/devel -DCMAKE_INSTALL_PREFIX=/home/hanjiayi/GM6020_ros_ws/install -G Unix Makefiles

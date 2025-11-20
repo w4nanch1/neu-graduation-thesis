@@ -1,0 +1,7 @@
+<launch>
+
+<rosparam file="$(find gm6020_can)/config/params.yaml" command="load"/>
+
+<node pkg="gm6020_can" type="motorcan_ctr_node" name="motor_ctr_node" output="screen" />
+
+</launch>

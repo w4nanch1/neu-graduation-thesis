@@ -1,0 +1,8 @@
+prefix=/home/hanjiayi/GM6020_ros_ws/install
+
+Name: gm6020_can
+Description: Description of gm6020_can
+Version: 0.0.0
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib -lrobomaster_gm6020_ros
+Requires: roscpp rospy std_msgs tf

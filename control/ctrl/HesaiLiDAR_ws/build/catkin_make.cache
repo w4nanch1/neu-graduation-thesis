@@ -1,0 +1,2 @@
+HesaiLidar_General_ROS-master:data_process:gm6020_can
+-DCATKIN_DEVEL_PREFIX=/home/hanjiayi/HesaiLiDAR_ws/devel -DCMAKE_INSTALL_PREFIX=/home/hanjiayi/HesaiLiDAR_ws/install -G Unix Makefiles
